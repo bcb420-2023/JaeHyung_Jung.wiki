@@ -12,6 +12,26 @@
 *created first new journal entry and linked it to the main page
 
 === Set up Docker ===
+*Downloaded Docker on Mac M1 Chip laptop
+*There was not a lot of configuration used the code provided in slides
+*docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2023
+*The above code did not work so tried a fix with 
+*docker run -e PASSWORD=changeit --rm \
+  --platform linux/amd64
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2023
+*This code also would not let me access localhost:8787
+*Went on my Windows PC
+*Downloaded Docker
+*Updated the kernel and WSL2 system as it required
+*Went to my Documents/School/BCB420 file
+*Ran this code below
+*docker run -e PASSWORD=changeit --rm
+  -v ${PWD}:/home/rstudio/projects -p 8787:8787
+  risserlin/bcb420-base-image:winter2023
+*Was able to access localhost:8787 this time
 == Conclusion ==
 
 == Outlook ==
