@@ -10,6 +10,7 @@
 *Created the wiki on github page.
 *Added creative commons tag on footers
 *created first new journal entry and linked it to the main page
+*Added my wiki link and repository link on the student wiki page
 
 === Set up Docker ===
 *Downloaded Docker on Mac M1 Chip laptop
