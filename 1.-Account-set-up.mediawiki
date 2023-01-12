@@ -24,6 +24,8 @@
   -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
   risserlin/bcb420-base-image:winter2023
 *This code also would not let me access localhost:8787
+*Downloaded Rosetta which helps to use Intel and Apple silicon chips integration I believe?
+*Still did not work
 *Went on my Windows PC
 *Downloaded Docker
 *Updated the kernel and WSL2 system as it required
@@ -34,5 +36,7 @@
   risserlin/bcb420-base-image:winter2023
 *Was able to access localhost:8787 this time
 == Conclusion ==
+*I still want to use my M1 Mac for this course since my Windows PC is a desktop. The portability will be an issue when I will be forced to work on assignments at school not my home.
 
 == Outlook ==
+*Research further on how to get localhost:8787 rstudio server to work on the M1 chip also
