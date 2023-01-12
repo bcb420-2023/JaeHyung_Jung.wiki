@@ -8,4 +8,4 @@ My email address is Brian.jung@mail.utoronto.ca
 
 == Journal ==
 
-[[Account set up]]
+[[1. Account set up]]
