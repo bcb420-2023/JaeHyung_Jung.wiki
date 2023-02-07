@@ -6,6 +6,11 @@
 '''End Date''': <br>
 
 == Finding the data set ==
+
+I use code provided from the lecture. But I change the search criteria to SARS-COV-2, and COVID-19.
+I do this for two reasons. In the lecture the demonstration shows it with SARS-COV-2, and also my current research project in BCB330 is on SARS-COV-2.
+I thought it would be a win-win situation to get to know the virus more.
+
 <pre>
 <code>
 library(GEOmetadb)
@@ -37,7 +42,7 @@ shortened_filenames <- unlist(lapply(counts_files,
                                      FUN = function(x){x <- unlist(strsplit(x,";")) ;
                                      x <- x[grep(x,pattern= "count|cnt",ignore.case = TRUE)];
                                      tail(unlist(strsplit(x,"/")),n=1)}))
-shortened_filenames[1:10]
+shortened_filenames
 
 
 num_series <- dbGetQuery(con, 
@@ -50,3 +55,103 @@ gse.count[which(gse.count$Freq>6),]
 
 </code>
 </pre>
+
+This results in two outputs.
+
+<pre>
+<code>
+ Var1 Freq
+3  GSE148829  349
+4  GSE150316   88
+6  GSE151161   76
+7  GSE151764   56
+8  GSE151803   21
+9  GSE152075  484
+10 GSE152418   34
+11 GSE152641   86
+12 GSE153218   16
+13 GSE153610  102
+14 GSE153931   45
+17 GSE155286   13
+19 GSE156063  234
+20 GSE157852    9
+21 GSE158055  284
+22 GSE158752   67
+23 GSE159191   16
+24 GSE159522   12
+26 GSE160351    9
+27 GSE161731  198
+28 GSE161918  241
+29 GSE162038   80
+30 GSE162039   92
+31 GSE162113   71
+32 GSE162131   21
+33 GSE163426   58
+34 GSE164073   18
+35 GSE165461   72
+36 GSE165532   26
+</code>
+</pre>
+
+<pre>
+<code>
+
+ [1] "GSE165532_VIS_ctrl_Wi38_norm_counts.txt.gz"                                      
+ [2] "GSE165532_VIS_ctrl_Wi38_norm_counts.txt.gz"                                      
+ [3] "GSE165461_Normalized_read_counts.csv.gz"                                         
+ [4] "GSE164073_Eye_count_matrix.csv.gz"                                               
+ [5] "GSE163426_covidvsards.pcgenecounts.csv.gz"                                       
+ [6] "GSE162131_hNEC_count_table_final.txt.gz"                                         
+ [7] "GSE162113_in_vitro_cardiomyocyte_raw_counts.txt.gz"                              
+ [8] "GSE162038_all.count.txt.gz"                                                      
+ [9] "GSE162039_all.count.txt.gz"                                                      
+[10] "GSE161918_B2GSE161918_B3bulkRNAseq_countmtx.csv.gz"                              
+[11] "GSE161731_counts_key.csv.gz"                                                     
+[12] "GSE161382_counts.mtx.gz"                                                         
+[13] "GSE160351_DESEQ2_normalized_counts.txt.gz"                                       
+[14] "GSE160031_PoC_ReadCount_Table.csv.gz"                                            
+[15] "GSE160032_Test_ReadCount_Table.csv.gz"                                           
+[16] "GSE160033_Pilot_ReadCount_Table.csv.gz"                                          
+[17] "GSE160034_Extended_ReadCount_Table.csv.gz"                                       
+[18] "GSE159787_raw_counts.txt.gz"                                                     
+[19] "GSE159717_rnaseq_deseq_5dpi_counts_raw.tsv.gz"                                   
+[20] "GSE159522_Processed_read_counts_per_gene_all_conditions.csv.gz"                  
+[21] "GSE159191_Reads_count_human_genome_and_SARSCOV2.xlsx"                            
+[22] "GSE159191_Reads_count_human_genome_and_SARSCOV2.xlsx"                            
+[23] "GSE158752_IMSA_BEC-RAW_Counts.txt.gz"                                            
+[24] "GSE158055_covid19_counts.mtx.gz"                                                 
+[25] "GSE158055_covid19_counts.mtx.gz"                                                 
+[26] "GSE157852_CPO_RawCounts.txt.gz"                                                  
+[27] "GSE156063_swab_gene_counts.csv.gz"                                               
+[28] "GSE155518_counts_tpm.xlsx"                                                       
+[29] "GSE155286_covid19_counts_tximport.csv.gz"                                        
+[30] "GSE154768_HAE_raw_counts.txt.gz"                                                 
+[31] "GSE154769_longitudinal_raw_counts.txt.gz"                                        
+[32] "GSE154244_RawReadCount.txt.gz"                                                   
+[33] "GSE153931_cd8_t24_processed_data_umi_counts.txt.gz"                              
+[34] "GSE153970_allnormalized_deseq_counts.txt.gz"                                     
+[35] "GSE153610_all_pops.briefR.cnt.txt.gz"                                            
+[36] "GSE153218_20200516_raw_counts_SARS2_revised.csv.gz"                              
+[37] "GSE152641_Inflammatix_COVID19_counts_entrez.csv.gz"                              
+[38] "GSE152418_p20047_Study1_RawCounts.txt.gz"                                        
+[39] "GSE152075_raw_counts_GEO.txt.gz"                                                 
+[40] "GSE151879_raw_counts_genes.hESC-derived_cardiomyocytes.txt.gz"                   
+[41] "GSE151879_raw_counts_genes.hESC-derived_cardiomyocytes.txt.gz"                   
+[42] "GSE151803_counts.txt.gz"                                                         
+[43] "GSE151764_user_S5-0093-279-OIRRA_2_20200423_581.mean_hk_scaled_log2_count.csv.gz"
+[44] "GSE151161_Raw_counts.csv.gz"                                                     
+[45] "GSE150392_Cov_Mock_Raw_COUNTS.csv.gz"                                            
+[46] "GSE150316_RawCounts_Final.txt.gz"                                                
+[47] "GSE148829_NasalSSS_cleaned_raw_expression_counts.csv.gz"                         
+[48] "GSE148829_NasalSSS_cleaned_raw_expression_counts.csv.gz"                         
+[49] "GSE148696_counts.txt.gz"                                                         
+[50] "GSE148697_counts.txt.gz"                                                         
+[51] "GSE147507_RawReadCounts.tsv.gz"  
+
+</code>
+</pre>
+
+From here I try to search for GSE where they are in the first list, and the name as RAW in it. Since I want to be working with RAW data as recommended in the lecture.
+The first GSE with raw in it is "GSE159787_raw_counts.txt.gz". However this is taken by a classmate. 
+The second one with no other deseq, or special names attached is the [23] "GSE158752_IMSA_BEC-RAW_Counts.txt.gz".
+I'm going to try and get this one approved.
