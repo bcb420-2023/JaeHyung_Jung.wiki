@@ -6,4 +6,47 @@
 '''End Date''': <br>
 
 == Finding the data set ==
+<pre>
+<code>
+library(GEOmetadb)
 
+con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
+
+sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+             " gse.submission_date,",
+             " gse.supplementary_file", #<<
+             "FROM",
+             "  gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             "  JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             "  gse.submission_date > '2017-01-01' AND",
+             "  (gse.title LIKE '%SARS-CoV-2%' OR gse.title LIKE '%COVID-19%') AND", 
+             "  gpl.organism LIKE '%Homo sapiens%' AND",
+             "  gpl.technology LIKE '%high-throughput sequencing%' ",
+             "  ORDER BY gse.submission_date DESC",sep=" ")
+
+
+rs <- dbGetQuery(con,sql)
+counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
+                                           pattern = "count|cnt",ignore.case = TRUE)]
+
+series_of_interest <- rs$gse[grep(rs$supplementary_file,
+                                  pattern = "count|cnt",ignore.case = TRUE)]
+
+shortened_filenames <- unlist(lapply(counts_files,
+                                     FUN = function(x){x <- unlist(strsplit(x,";")) ;
+                                     x <- x[grep(x,pattern= "count|cnt",ignore.case = TRUE)];
+                                     tail(unlist(strsplit(x,"/")),n=1)}))
+shortened_filenames[1:10]
+
+
+num_series <- dbGetQuery(con, 
+                         paste("select * from gsm where series_id in ('", 
+                               paste(series_of_interest,collapse="','"), 
+                               "')", collapse = ""))
+gse.count <- as.data.frame(table(num_series$series_id))
+series_of_interest_with_counts <- gse.count[which(gse.count$Freq>6),1]
+gse.count[which(gse.count$Freq>6),]
+
+</code>
+</pre>
