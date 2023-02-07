@@ -8,5 +8,6 @@ My email address is Brian.jung@mail.utoronto.ca
 
 == Journal ==
 
-[[1. Account set up]]
-[[2. Assignment 1:]]
+[[1. Account set up]] 
+
+[[Assignment 1: Finding a dataset]]
