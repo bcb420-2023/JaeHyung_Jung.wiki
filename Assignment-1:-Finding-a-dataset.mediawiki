@@ -155,3 +155,7 @@ From here I try to search for GSE where they are in the first list, and the name
 The first GSE with raw in it is "GSE159787_raw_counts.txt.gz". However this is taken by a classmate. 
 The second one with no other deseq, or special names attached is the [23] "GSE158752_IMSA_BEC-RAW_Counts.txt.gz".
 I'm going to try and get this one approved.
+
+I decided to look further in the list and found another raw data set GSE152075_raw_counts_GEO.txt.gz with more samples.
+
+Going to ask in lecture which dataset is preferred or seems better.
