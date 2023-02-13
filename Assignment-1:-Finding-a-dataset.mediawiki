@@ -159,3 +159,28 @@ I'm going to try and get this one approved.
 I decided to look further in the list and found another raw data set GSE152075_raw_counts_GEO.txt.gz with more samples.
 
 Going to ask in lecture which dataset is preferred or seems better.
+
+2023/02/13
+
+Updating journal. GSE152075 has been approved by the Professor.
+
+Have been working on this for a few days, updating journal with information done in last few days.
+
+Watched all the lectures up to 4.
+
+Read through the published article that used the GSE152075 data.
+
+Most code was referenced from the lecture slides. 
+
+Difficulties that was faced up until current state.
+
+The gene names were thought to be in HUGO from first glance, however majority of the gene names were in a NCBI reference sequence ID form for example (	
+AC016739). Had to convert this into Ensemblid, and HUGO. 
+
+The next obstacle was that there are multiple Ensemblid that correspond to a single HUGO so the dataframe made duplicates.
+
+Needed to delete the duplicated Ensemblid to be able to merge with the original raw count dataset that has the sequence count. 
+
+Wrote some visualization before normalization however I have over 400 samples that is way too many to create a boxplot with.
+
+Need to ask professor about this.
