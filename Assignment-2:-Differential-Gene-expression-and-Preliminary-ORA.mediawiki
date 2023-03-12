@@ -4,3 +4,12 @@
 '''End Date''': <br>
 
 == Write summary of A1==
+Listened into the lecture of dispersion and applied dispersion to my dataset
+
+== Differential expression Lecture ==
+Followed through with the lecture, and applied same principles to my data.
+Had some trouble shooting because my data is formatted differently from the one using in lecture.
+Was able to get a lot of meaningful pvalues, and adjusted pvalues. 
+The main problem I ran into was the sample size. The sample size is so large that the function estimateDisp() does not actually finish.
+It runs into a runtime error. I reduced the sample size to 50 and seemed to work fine. 
+I'm waiting for the approval from the professor that it is ok to randomly sample from the data, but it almost seems impossible to run on my computer with such a large sample size. 
