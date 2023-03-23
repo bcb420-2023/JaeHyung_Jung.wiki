@@ -1,1 +1,23 @@
-test
+'''Objective''': Annotation source <br>
+'''Time Estimated''': 1 hour'''Taken''': 0.5 h <br>
+'''Start Date''': 03/22/2023 <br>
+'''End Date''': 03/22/2023<br>
+
+== What sort of data is it? What sort of information does it offer us? ==
+UCSC is a genome browser. It provides information about locations of genes on a specific genome model with illustrations. 
+Very useful to use when wanting insight on the position of multiple genes relative to the chromosome position.
+
+== When and where was it published? Was it published? ==
+Published by "THE REGENTS OF THE UNIVERSITY OF CALIFORNIA" in 2000.
+
+== Is this annotation set updated regularly or is it a static source? ==
+It is updated regularly and posts news about it. The latest update was on March 8 2023.
+
+== Where can I find this data? (link to the download web address or ftp site or publication where it can be found) ==
+https://genome.ucsc.edu/goldenPath/newsarch.html
+
+== How is the data formatted and released? Does it exist in some sort of standard file format? ==
+Data can be retrieved using JSON API, MySQL server, FTP server. Data formats in this website include FASTA.
+
+== What identifiers are associated with these annotations? ==
+Ensembl, Refseq, and ENCODE I believe are used.
