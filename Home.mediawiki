@@ -15,3 +15,7 @@ My email address is Brian.jung@mail.utoronto.ca
 [[Annotation Source]]
 
 [[Assignment 2: Differential Gene expression and Preliminary ORA]]
+
+[[Homework: GSEA]]
+
+[[Assignment 3: Data set Pathway and Network Analysis]]
