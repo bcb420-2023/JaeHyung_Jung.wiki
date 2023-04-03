@@ -18,3 +18,13 @@ Min size: 15.
 Got results.
 
 == Run cytoscape after watching lecture ==
+Finished watching lecture.
+Ran GSEA.
+With the GSEA results there was an error putting the results in cytoscape.
+Using this forum (https://github.com/BaderLab/EnrichmentMapApp/issues/432) solved issue by replacing values in na_pos.tsv file --- with 1's. 
+With cytoscape analyzed the data.
+Red: upregulated genes of positive COVID19 samples compared to negative samples.
+Blue: Downregulated genes of positive COVID19 samples compared to positive samples.
+Found out a feature of auto annotate on cytoscape, very convenient. Used it to annotate the data. 
+One of the things asked in lecture is publication ready figure but no idea what it is.
+
