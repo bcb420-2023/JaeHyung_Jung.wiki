@@ -35,4 +35,48 @@ Collapsing the cytoscape network.
 4. Click Create summary table <br> 
 5. This creates a summary table of the annotations in a collapsed form. <br>
 
+== Interpretation and detailed view of results == 
+
+Answered number 1. and 2. in the questions after searching the literature about COVID-19 <br>
+Found alignments with the upregulation and downregulation results for original paper and in the literature. <br>
+Used the abstract and results to back up my statements including this quotation "SARS-CoV-2 induced a strong antiviral response with up-regulation of antiviral factors such as OAS1-3 and IFIT1-3 and T helper type 1 (Th1) chemokines CXCL9/10/11, as well as a reduction in transcription of ribosomal proteins" from the original paper (Lieberman et al). <br>
+
+Found more evidence in the literature about interferons and cytoplasmic translation (Poma et al.), (Zhang et al.). Upregulation evidence for interferons and downregulation evidence for cytoplasmic translation. <br>
+
+I originally opted for number 2. option. <br>
+Looking into this further I found the instructions very vague and hard to execute well. After about 2 hours of researching on exactly what to do decided to do another option. <br>
+
+I opted for the post analysis number 1. option. <br>
+Watched the lecture on post-analysis and decided to go for drug targets. <br>
+Drug targets was chosen since treatment of COVID-19 drugs have been efficient in lowering mortality rate and it is essential in ICU patients. <br>
+
+Download the sample geneset of drugs from the bader lab. (http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/DrugTargets/Human_DrugBank_all_symbol.gmt). <br>
+In EnrichmentMap tab in cytoscape press options... <br>
+Add signature geneset. <br>
+Use the bader lab from the link. <br>
+
+The dataset was so spread out so I couldn't really get a zoomed in picture.<br>
+Decided to insert table values instead of network since the nodes were so spread out and not visible. <br>
+
+Did a post analysis on NADH. Literature indicates that NAD+ deficiency could be very important in severe COVID-19 patients (Miller et al.).  <br>
+
+== Questions I asked on 04/04/2023 lecture ==
+
+I asked what exactly was the publication ready figure. It was a tidied up version of the network from cytoscape. So I prepared my publication ready figure by tidying it up. <br>
+
+I also asked what kind of analysis was wanted for 4. in cytoscape visualization part. Where we have to talk about a model and novel pathways. It was I had to compare the results to original paper model. And any novel pathways whether or not the geneset is large we could study it as a novel pathway. <br>
+
+Asked if I clearly explained my Assignment 1, and Assignment 2 do I have to do this part from the assignment. "You can include your previous notebooks as subsections of this report by following the instructions outlined here: https://yihui.org/knitr/demo/child/Links to an external site.". The professor said no.
+
+All things fixed and Assignment 3 done. 
+
+
+== References == 
+Lieberman, Nicole AP, Vikas Peddu, Hong Xie, Lasata Shrestha, Meei-Li Huang, Megan C Mears, Maria N Cajimat, et al. 2020. “In Vivo Antiviral Host Transcriptional Response to SARS-CoV-2 by Viral Load, Sex, and Age.” PLoS Biology 18 (9): e3000849. <br>
+
+Miller, R., A. R. Wentzel, and G. A. Richards. 2020. “COVID-19: NAD+ Deficiency May Predispose the Aged, Obese and Type2 Diabetics to Mortality Through Its Effect on SIRT1 Activity.” Medical Hypotheses 144: 110044. https://doi.org/https://doi.org/10.1016/j.mehy.2020.110044. <br>
+
+Poma, Anna Maria, Alessandro Basolo, Daniele Bonuccelli, Agnese Proietti, Elena Macerola, Clara Ugolini, Ludovica Torregrossa, et al. 2021. “Activation of Type i and Type II Interferon Signaling in SARS-CoV-2-Positive Thyroid Tissue of Patients Dying from COVID-19.” Thyroid : Official Journal of the American Thyroid Association 31 (12): 1766–75. https://doi.org/10.1089/thy.2021.0345. <br>
+
+Zhang, Dongdong, Longlong Zhu, Yu Wang, Pengfei Li, and Yu Gao. 2022. “Translational Control of COVID-19 and Its Therapeutic Implication.” Frontiers in Immunology 13: 857490. https://doi.org/10.3389/fimmu.2022.857490. <br>
 
