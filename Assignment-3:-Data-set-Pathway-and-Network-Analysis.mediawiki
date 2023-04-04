@@ -66,9 +66,22 @@ I asked what exactly was the publication ready figure. It was a tidied up versio
 
 I also asked what kind of analysis was wanted for 4. in cytoscape visualization part. Where we have to talk about a model and novel pathways. It was I had to compare the results to original paper model. And any novel pathways whether or not the geneset is large we could study it as a novel pathway. <br>
 
-Asked if I clearly explained my Assignment 1, and Assignment 2 do I have to do this part from the assignment. "You can include your previous notebooks as subsections of this report by following the instructions outlined here: https://yihui.org/knitr/demo/child/Links to an external site.". The professor said no.
+Asked if I clearly explained my Assignment 1, and Assignment 2 do I have to do this part from the assignment. "You can include your previous notebooks as subsections of this report by following the instructions outlined here: https://yihui.org/knitr/demo/child/Links to an external site.". The professor said no. <br>
 
-All things fixed and Assignment 3 done. 
+
+== Compilation == 
+Turn on docker. Turn on windows powershell. <br>
+Place in code. <br>
+docker run --rm -it -v ${PWD}/Documents/School/BCB420:/Home/rstudio/projects --user rstudio risserlin/bcb420-base-image:winter2023 /usr/local/bin/R -e "rmarkdown::render('/Home/rstudio/projects/JaeHyung_Jung/A3_JaeHyungJung.Rmd',output_file='/Home/rstudio/projects/JaeHyung_Jung/A3_JaeHyungJung.html')" > output <br>
+HTML outputs well with this code. <br>
+
+Github A3 link. <br>
+
+https://github.com/bcb420-2023/JaeHyung_Jung/blob/main/A3_JaeHyungJung.Rmd <br>
+
+
+All things fixed and Assignment 3 done. <br>
+
 
 
 == References == 
