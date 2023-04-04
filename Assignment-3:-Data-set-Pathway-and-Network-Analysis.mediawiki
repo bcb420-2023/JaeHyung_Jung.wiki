@@ -28,3 +28,11 @@ Blue: Downregulated genes of positive COVID19 samples compared to positive sampl
 Found out a feature of auto annotate on cytoscape, very convenient. Used it to annotate the data. 
 One of the things asked in lecture is publication ready figure but no idea what it is.
 
+Collapsing the cytoscape network.
+1. Ctrl + drag all nodes and edges in the network <br>
+2. Navigate to Autoannotate tab retrieved by downloading the autoannotate app <br>
+3. Right click <br>
+4. Click Create summary table <br> 
+5. This creates a summary table of the annotations in a collapsed form. <br>
+
+
