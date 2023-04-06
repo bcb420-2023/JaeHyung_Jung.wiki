@@ -82,7 +82,8 @@ https://github.com/bcb420-2023/JaeHyung_Jung/blob/main/A3_JaeHyungJung.Rmd <br>
 
 All things fixed and Assignment 3 done. <br>
 
-
+== Conclusion ==
+Need to find a way to run a large dataset like mine in all the tools used up to Assignment 3. It was a big shame I had to randomly sample the data to conduct most of the analysis since I lacked computing power. A more optimized algorithm or a more powerful computer is needed.
 
 == References == 
 Lieberman, Nicole AP, Vikas Peddu, Hong Xie, Lasata Shrestha, Meei-Li Huang, Megan C Mears, Maria N Cajimat, et al. 2020. “In Vivo Antiviral Host Transcriptional Response to SARS-CoV-2 by Viral Load, Sex, and Age.” PLoS Biology 18 (9): e3000849. <br>
