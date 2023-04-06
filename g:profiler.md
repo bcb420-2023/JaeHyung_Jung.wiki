@@ -44,4 +44,6 @@ Types of ovarian cancer by Cancer research UK (https://www.cancerresearchuk.org/
 - Borderline ovarian tumours <br>
 I'm not sure what it has to do with the 4, but I believe the cancer has to do something with lymphocytes. <br>
 
+== Conclusion ==
+g:profiler is a very quick and easy tool for pathway analysis. The problem I encountered in my assignment was that datasets that are too large are not possible on the  web browser. In the future should use if available the app or through R. 
 
