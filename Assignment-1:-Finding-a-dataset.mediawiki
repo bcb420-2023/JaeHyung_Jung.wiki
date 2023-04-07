@@ -11,6 +11,8 @@ I use code provided from the lecture. But I change the search criteria to SARS-C
 I do this for two reasons. In the lecture the demonstration shows it with SARS-COV-2, and also my current research project in BCB330 is on SARS-COV-2.
 I thought it would be a win-win situation to get to know the virus more.
 
+Below code is copied from bcb420 U of t lecture material. Accessible only through course students. <br>
+
 <pre>
 <code>
 library(GEOmetadb)
